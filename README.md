@@ -1,96 +1,5 @@
 ## Nandhana S (26011506)
-# 1. Datatypes : Read and Print a String
-
-## 🎯 Aim
-To write a Python program to read a string from the user and then print it.
-
-## 🧠 Algorithm
-1. Assign a variable named `men_stepped_on_the_moon`.
-2. Use `input()` to read a string from the user and store it in the variable.
-3. Print the value stored in the variable.
-
-## 🧾 Program
-```py
-men_stepped_on_the_moon=int(input())
-print(men_stepped_on_the_moon)
-```
-## Output
-<img width="942" height="207" alt="image" src="https://github.com/user-attachments/assets/1d072b28-49d8-4cb6-a634-28f3cfce4947" />
-
-## Result
-Successfully wrote a Python program to read a string from the user and then print it.
-
-# 2. Datatypes : Print the Type of the Literal
-
-## 🎯 Aim
-To write a Python program that prints the characters `'T'` and `'a'` using character literals.
-
-## 🧠 Algorithm
-1. Assign a variable named `user_input`.
-2. Use `input()` to read a string from the user and store it in the variable.
-3. Print the value stored in the variable by using the type function to find the type and then to get the input from the user insert eval.
-
-## 🧾 Program
-```py
-user_input=input()
-print(type(eval(user_input)))
-```
-## Output
-<img width="517" height="235" alt="image" src="https://github.com/user-attachments/assets/364a9ee5-47a3-48ad-bcb9-f4849350616f" />
-
-## Result
-Successfully wrote a Python program that prints the character type for the given question or input.
-
-# 3. Datatypes : convert and print them into a complex number
-## 🎯 Aim
-To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its imaginary parts.
-
-## 🧠 Algorithm
-1. Read an integer input from the user and assign it to the variable `a` (real part).
-2. Read another integer input from the user and assign it to the variable `b` (imaginary part).
-3. Create a complex number `x` using the `complex(a, b)` function.
-4. Print the complex number `x`.
-5. Print the imaginary part of `x` using `x.imag`.
-
-## 💻 Program
-```py
-real_part = float(input())
-imag_part = float(input())
-complex_num = complex(real_part, imag_part)
-print(complex_num)
-print(imag_part)
-```
-## Output
-<img width="371" height="230" alt="image" src="https://github.com/user-attachments/assets/cc178900-f596-4b1e-962b-d8ba19687b24" />
-
-## Result
-Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
-
-# 4. Conditional statements :  largest among three Integer Numbers
-## 🎯 Aim
-To write a Python program that prints the characters `'T'` and `'a'` using character literals.
-
-## 🧠 Algorithm
-1. Assign a variable named `a`,`b`,`c`.
-2. Use `int(input())` to read the string from the user and store it in the variables.
-3. assign the lar variable with max(a,b,c) to find the largest.
-4. Print the value stored in the variable.
-
-## 🧾 Program
-```py
-a=int(input())
-b=int(input())
-c=int(input())
-lar=max(a,b,c)
-print(f"The largest of the three a= {a} b= {b} c= {c} is {lar}")
-```
-## Output
-<img width="1075" height="297" alt="image" src="https://github.com/user-attachments/assets/8cf45bd5-3748-4447-a325-061b5fca84dc" />
-
-## Result
-Successfully wrote a Python program that prints the character type for the given question or input.
-
-# 5. Conditional Statements : Even or Odd Checker
+# 1. Conditional Statements in Python: Even or Odd Checker
 
 ## 🎯 Aim
 To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
@@ -117,3 +26,109 @@ else:
 
 ## Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
+
+
+# 2. Datatypes-Boolean Expression Evaluation in Python
+
+## 🎯 Aim
+To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
+
+## 🧠 Algorithm
+1. Set variable `a` to the result of the expression `0 == True`.
+2. Set variable `b` to the result of the expression `False == False`.
+3. Set variable `c` to the result of the expression `True + True`.
+4. Set variable `d` to the result of the expression `False + 9`.
+5. Print the value of `a` with the label "a is".
+6. Print the value of `b` with the label "b is".
+7. Print the value of `c` with the label "c:".
+8. Print the value of `d` with the label "d:".
+
+## 💻 Program
+```py
+a=0==True
+b=False==False 
+c=True+True
+d=False+9
+print("a is",a)
+print("b is",b)
+print("c:",c)
+print("d:",d)
+```
+## Output
+<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
+
+## Result
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
+
+
+# 3. Datatypes-Character Literal in Python
+
+## 🎯 Aim
+To write a Python program that prints the characters `'T'` and `'a'` using character literals.
+
+## 🧠 Algorithm
+1. Print the character `'T'`.
+2. Print the character `'a'`.
+
+## 🧾 Program
+```py
+x='T'
+y='a'
+print(x)
+print(y)
+```
+## Output
+<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b27cd5-d615-4715-be2b-cc281b4bf945" />
+
+## Result
+Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
+
+# 4. Datatypes-Complex Number Creation in Python
+
+## 🎯 Aim
+To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
+
+## 🧠 Algorithm
+1. Read an integer input from the user and assign it to the variable `a` (real part).
+2. Read another integer input from the user and assign it to the variable `b` (imaginary part).
+3. Create a complex number `x` using the `complex(a, b)` function.
+4. Print the complex number `x`.
+5. Print the real part of `x` using `x.real`.
+6. Print the imaginary part of `x` using `x.imag`.
+
+## 💻 Program
+```py
+a=int(input())
+b=int(input())
+x=complex(a,b)
+print(x)
+print(float(x.real))
+print(float(x.imag))
+```
+## Output
+<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/3b99b238-0dd4-42d4-a9d2-5b1412586ebd" />
+
+## Result
+Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
+
+
+# 5. Datatypes-Read and Print a String in Python
+
+## 🎯 Aim
+To write a Python program to read a string from the user and then print it.
+
+## 🧠 Algorithm
+1. Assign a variable named `men_stepped_on_the_moon`.
+2. Use `input()` to read a string from the user and store it in the variable.
+3. Print the value stored in the variable.
+
+## 🧾 Program
+```py
+men_stepped_on_the_moon=int(input())
+print(men_stepped_on_the_moon)
+```
+## Output
+<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
+
+## Result
+Successfully wrote a Python program to read a string from the user and then print it.
